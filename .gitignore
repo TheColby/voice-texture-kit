@@ -1,0 +1,8 @@
+out/
+__pycache__/
+*.wav
+*.aiff
+*.aif
+*.mp3
+*.dspreset
+.DS_Store
